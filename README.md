@@ -7,6 +7,7 @@ Select a tool for installation instructions and usage notes.
 | ツール / Tool | 用途 | Description |
 | --- | --- | --- |
 | [StepFit](plugins/StepFit/) | FFXIVの足元と姿勢を自動調整するDalamudプラグイン | A Dalamud plugin that adjusts foot placement and posture in FFXIV |
+| [Foot Camera](plugins/FootCamera/) | 三人称カメラの回転中心をキャラクターやマウントの足元に固定 | Orbit the third-person camera around your feet or mount |
 
 ## Dalamud カスタムリポジトリ / Custom plugin repository
 
