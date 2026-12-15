@@ -1,0 +1,25 @@
+# Tools
+
+ツールとプラグインの一覧です。導入方法や使い方は各ツールのページをご覧ください。
+
+Select a tool for installation instructions and usage notes.
+
+| ツール / Tool | 用途 | Description |
+| --- | --- | --- |
+| [StepFit](plugins/StepFit/) | FFXIVの足元と姿勢を自動調整するDalamudプラグイン | A Dalamud plugin that adjusts foot placement and posture in FFXIV |
+
+## Dalamud カスタムリポジトリ / Custom plugin repository
+
+```text
+https://raw.githubusercontent.com/Hoshi717536/Tools/main/repo.json
+```
+
+Dalamudの設定でこのURLをカスタムプラグインリポジトリに追加し、有効にして保存します。インストールと更新はプラグインインストーラーから行えます。
+
+Add this URL under **Custom Plugin Repositories** in Dalamud settings, enable it and save. Use the plugin installer to install or update plugins.
+
+## ダウンロード / Downloads
+
+[Releases](https://github.com/Hoshi717536/Tools/releases) でツール名とバージョンを確認し、必要なファイルを選んでください。ライセンスは各ツールの配布物に記載しています。
+
+Find the tool name and version in [Releases](https://github.com/Hoshi717536/Tools/releases). Each package includes its license.
