@@ -1,1 +1,28 @@
-[]
+[
+  {
+    "Author": "Hoshi",
+    "Name": "StepFit",
+    "InternalName": "StepFit",
+    "AssemblyVersion": "0.8.17.0",
+    "Description": "足場に合わせて両足と姿勢を調整します。設定は /stepfit。\nAdjusts foot placement and posture to match the ground. Open settings with /stepfit.\nAGPL-3.0-or-later",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "ik",
+      "animation"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/Hoshi717536/Tools/main/plugins/StepFit/icon.png",
+    "Punchline": "足元の自動調整 / Automatic foot placement",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/Hoshi717536/Tools",
+    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/StepFit-v0.8.17/StepFit-0.8.17.zip",
+    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/StepFit-v0.8.17/StepFit-0.8.17.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": "1797336962"
+  }
+]
