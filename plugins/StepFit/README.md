@@ -36,6 +36,18 @@ FFXIVクライアントの言語が日本語なら日本語、それ以外なら
 
 StepFit uses Japanese when the FFXIV client runs in Japanese and English for all other client languages.
 
+## 0.8.20 の変更点 / Changes in 0.8.20
+
+- 左右に傾いた斜面では、つま先の向きと足首の角度を調整し、必要に応じて足幅を狭めます。
+- 段差で上下に片足ずつ置いて安定できる場合は、その姿勢を優先します。静止中に足首が測定位置からずれて、靴が浮いたり沈んだりする問題を修正しました。
+- 「歩行時も補正」の下に「コンテンツ中も有効」を追加しました。初期値はオフです。オンでも戦闘中やカットシーン中は一時停止します。
+- 0.8.19.1 テスト版の接地判定と丸い足場の調整も含みます。
+
+- On cross-slopes, StepFit adjusts toe direction and ankle angles and narrows the stance when needed.
+- At a step, StepFit prefers a stable stance with one foot on each level. Fixed a mismatch between sampled and animated ankle positions that could leave shoes floating or sunk into the ground.
+- **Enable in duties** appears below **Adjust while walking** and defaults to off. Combat and cutscenes still pause adjustment.
+- Includes the contact and rounded-surface changes from the 0.8.19.1 preview.
+
 ## 0.8.19.1 テスト版の変更点 / Changes in 0.8.19.1 testing
 
 静止時、両足の衝突面より下に表示モデルがある場合は、靴底を支えられるか、両脚を下ろす空間があるかを確認します。丸い足場では頂点付近に両足を前後に置く姿勢を優先し、同じ足場の急斜面側だけに体重が偏る姿勢を避けます。設定の追加はありません。
