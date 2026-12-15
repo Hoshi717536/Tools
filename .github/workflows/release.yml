@@ -1,0 +1,82 @@
+name: Publish Dalamud plugins
+on:
+  push:
+    branches: [main]
+    paths: ['plugins/*/*.zip', 'release.py', '.github/workflows/release.yml']
+  public:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: dalamud-catalog
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Build plugin packages and check the catalog
+        run: |
+          set -euo pipefail
+          python3 release.py > tags.txt
+          while read -r tag; do
+            cp out/repo.json "out/$tag/"
+            (cd "out/$tag" && sha256sum -c SHA256SUMS.txt)
+          done < tags.txt
+      - name: Verify release assets before updating the shared feed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PRIVATE_REPO: ${{ github.event.repository.private }}
+        run: |
+          set -euo pipefail
+          if [[ ! -s tags.txt ]]; then echo "No plugin version changes."; fi
+          url="https://raw.githubusercontent.com/$GITHUB_REPOSITORY/main/repo.json"
+          tip=$(git rev-parse HEAD)
+          printf 'Dalamud カスタムリポジトリ / Custom plugin repository\n\n%s\n\nソースとテストは別添の `-source.zip` に収録しています。\n\nSource and tests are in the separate `-source.zip` archive.\n' "$url" > notes.md
+          while read -r tag; do
+            if ! gh release view "$tag" >/dev/null 2>&1; then
+              gh release create "$tag" "out/$tag/"* --title "${tag%-v*} v${tag##*-v}" \
+                --target "$tip" --latest --notes-file notes.md
+            fi
+            mkdir -p "download/$tag"
+            gh release download "$tag" --dir "download/$tag"
+            for file in "out/$tag/"*; do
+              cmp "$file" "download/$tag/${file##*/}"
+              if [[ "$PRIVATE_REPO" == false ]]; then
+                curl -fsSL --retry 4 --retry-all-errors "https://github.com/$GITHUB_REPOSITORY/releases/download/$tag/${file##*/}" -o check.zip
+                cmp "$file" check.zip
+              fi
+              echo "Verified ${file##*/}"
+            done
+          done < tags.txt
+          if ! cmp -s repo.json out/repo.json; then
+            gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/repo.json" \
+              -f message="Update Dalamud plugin catalog" -f branch=main \
+              -f sha="$(git hash-object repo.json)" -f content="$(base64 -w0 out/repo.json)" --silent
+          fi
+          if [[ "$PRIVATE_REPO" == true ]]; then
+            gh api "repos/$GITHUB_REPOSITORY/contents/repo.json?ref=main" --jq .content | base64 -d > check.json
+            cmp check.json out/repo.json
+            echo 'Verified private catalog'
+            exit 0
+          fi
+          for delay in 1 3 8 15 30 60 120 90; do
+            sleep "$delay"
+            if curl -fsSL "$url" -o check.json && cmp -s check.json out/repo.json; then
+              if [[ "$GITHUB_EVENT_NAME" == public ]]; then
+                while read -r name link; do
+                  curl -fsSL --retry 4 --retry-all-errors "$link" -o check.zip
+                  cmp check.zip "plugins/$name/$name.zip"
+                  echo "Verified public install for $name"
+                done < <(jq -r '.[] | [.InternalName, .DownloadLinkInstall] | @tsv' check.json)
+              fi
+              echo "Verified $url" | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          done
+          exit 1

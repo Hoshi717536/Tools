@@ -1,0 +1,55 @@
+# StepFit
+
+FFXIVで足元の形に合わせて両足の位置と角度を調整し、腰と上体でバランスを取ります。補正は自分のキャラクターの見た目にのみ適用され、ゲーム内の移動座標は変わりません。
+
+StepFit adjusts your character’s feet to match the surfaces beneath them and shifts the hips and torso for balance. These changes affect only how your character looks on your screen. Your position in the game stays the same.
+
+## 導入と更新 / Installation and updates
+
+**Dalamud カスタムリポジトリ / Custom plugin repository**
+
+```text
+https://raw.githubusercontent.com/Hoshi717536/Tools/main/repo.json
+```
+
+1. Dalamudの設定で上記URLをカスタムプラグインリポジトリに追加し、有効にして保存します。
+2. プラグインインストーラーで **StepFit** を検索してインストールします。更新も同じ画面から行えます。
+
+1. In Dalamud settings, add the URL above to **Custom Plugin Repositories**, enable it and save.
+2. Search for **StepFit** in the plugin installer. Use the same installer for updates.
+
+## 操作 / Commands
+
+| コマンド / Command | 操作 | Action |
+| --- | --- | --- |
+| `/stepfit` | 設定画面を開く・閉じる | Toggle settings |
+| `/stepfit on` | 補正を有効にする | Enable adjustment |
+| `/stepfit off` | 補正を停止する | Disable adjustment |
+
+FFXIVクライアントの言語が日本語なら日本語、それ以外なら英語で表示します。
+
+StepFit uses Japanese when the FFXIV client runs in Japanese and English for all other client languages.
+
+## 足場の測定 / Surface detection
+
+補正中は地形・家具・庭具のモデルを直接測定し、ゲーム内の衝突判定を併用します。旧版で直接測定をオフにしていた場合も同じ動作になります。画面深度の読み取りは行いません。
+
+When adjustment is on, StepFit samples terrain and furnishing models directly and checks in-game collisions. This also applies to installations that previously disabled direct sampling. StepFit no longer reads screen depth.
+
+## 補正の範囲 / Limitations
+
+ゲームが読み込んだ地形や家具の形状と実際に見える面に差がある場合、足が浮いたり埋まったりすることがあります。負荷や表示に問題がある場合は `/stepfit off` で停止できます。
+
+Your feet may float or clip if the loaded terrain or furnishing geometry differs from the visible surface. Use `/stepfit off` to stop adjustments if you notice visual or performance issues.
+
+## 配布ファイル / Downloads
+
+[GitHub Releases](https://github.com/Hoshi717536/Tools/releases) からインストール用ZIP、ソースとテストを含む別配布の `-source.zip`、更新用JSON、SHA-256一覧を取得できます。
+
+Each release includes a plugin ZIP, a separate `-source.zip` with build instructions and tests, the Dalamud feed and SHA-256 checksums.
+
+## ライセンス / License
+
+AGPL-3.0-or-later。著作権表示と変更履歴は各ZIPの `NOTICE.md`、ライセンス全文は `LICENSE.txt` をご覧ください。
+
+See `NOTICE.md` for copyright notices and changes, and `LICENSE.txt` for the full AGPL-3.0-or-later license.
