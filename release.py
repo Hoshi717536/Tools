@@ -19,6 +19,18 @@ def version(text):
     return tuple(map(int, text.split('.')))
 
 
+def distributions(root):
+    for dist in sorted((root / 'plugins').iterdir()):
+        if dist.is_dir():
+            yield dist.name, dist, False
+            yield dist.name, dist / 'testing', True
+
+
+def clear_testing(meta):
+    for key in ('TestingAssemblyVersion', 'TestingDalamudApiLevel', 'TestingChangelog', 'DownloadLinkTesting'):
+        meta.pop(key, None)
+
+
 def package(repo, root=Path('.')):
     require(re.fullmatch(r'[A-Za-z0-9-]+/[A-Za-z0-9_.-]+', repo), 'Invalid repository')
     catalog = json.loads((root / 'repo.json').read_text(encoding='utf-8'))
@@ -27,13 +39,14 @@ def package(repo, root=Path('.')):
     out = root / 'out'
     out.mkdir(exist_ok=True)
     updates = []
-    for dist in sorted((root / 'plugins').iterdir()):
-        if not dist.is_dir():
-            continue
-        name = dist.name
+    for name, dist, testing in distributions(root):
         require(re.fullmatch(r'[A-Za-z0-9_][A-Za-z0-9_.-]*', name), 'Invalid plugin name')
         binary_path, source_path = dist / (name + '.zip'), dist / 'source.zip'
         if not binary_path.exists() and not source_path.exists():
+            if testing:
+                if name in current:
+                    clear_testing(current[name])
+                continue
             require(name not in current, 'Missing distribution for ' + name)
             continue  # Documentation may precede the first release.
         require(binary_path.is_file() and source_path.is_file(),
@@ -53,13 +66,24 @@ def package(repo, root=Path('.')):
                 files[dll].startswith(b'MZ'), 'Invalid API or DLL')
         ver = meta['AssemblyVersion']
         number = version(ver)
-        if name in current:
+        if testing:
+            require(name in current, 'A stable version must exist before testing')
+            stable = current[name]
+            if number <= version(stable['AssemblyVersion']):
+                clear_testing(stable)
+                continue
+            prior = stable.get('TestingAssemblyVersion')
+            if prior:
+                require(number >= version(prior), 'Testing version rollback for ' + name)
+                if number == version(prior):
+                    continue
+        elif name in current:
             previous = version(current[name]['AssemblyVersion'])
             require(number >= previous, 'Version rollback for ' + name)
             if number == previous:
                 continue
         short = ver.removesuffix('.0')
-        tag = f'{name}-v{short}'
+        tag = f'{name}-v{short}' + ('-testing' if testing else '')
         folder = out / tag
         folder.mkdir(exist_ok=True)
         source = folder / f'{name}-{short}-source.zip'
@@ -89,7 +113,22 @@ def package(repo, root=Path('.')):
                     IsTestingExclusive=False, LastUpdate=str(calendar.timegm(stamp)))
         if (dist / 'icon.png').is_file():
             meta['IconUrl'] = f'https://raw.githubusercontent.com/{repo}/main/plugins/{name}/icon.png'
-        current[name] = meta
+        if testing:
+            stable.update(TestingAssemblyVersion=ver, TestingDalamudApiLevel=meta['DalamudApiLevel'],
+                          DownloadLinkTesting=link, IsTestingExclusive=False)
+            changes = dist / 'changelog.txt'
+            if changes.is_file():
+                stable['TestingChangelog'] = changes.read_text(encoding='utf-8').strip()
+            else:
+                stable.pop('TestingChangelog', None)
+        else:
+            # Preserve an active, newer preview across intermediate stable releases.
+            prior = current.get(name, {})
+            if prior.get('TestingAssemblyVersion') and version(prior['TestingAssemblyVersion']) > number:
+                for key in ('TestingAssemblyVersion', 'TestingDalamudApiLevel', 'TestingChangelog', 'DownloadLinkTesting'):
+                    if key in prior:
+                        meta[key] = prior[key]
+            current[name] = meta
         updates.append((tag, binary, source))
     index = out / 'repo.json'
     index.write_text(json.dumps(list(current.values()), ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')

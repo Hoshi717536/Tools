@@ -2,7 +2,7 @@ name: Publish Dalamud plugins
 on:
   push:
     branches: [main]
-    paths: ['plugins/*/*.zip', 'release.py', '.github/workflows/release.yml']
+    paths: ['plugins/*/*.zip', 'plugins/*/testing/*.zip', 'release.py', '.github/workflows/release.yml']
   public:
   workflow_dispatch:
 permissions:
@@ -40,8 +40,16 @@ jobs:
           printf 'Dalamud カスタムリポジトリ / Custom plugin repository\n\n%s\n\nソースとテストは別添の `-source.zip` に収録しています。\n\nSource and tests are in the separate `-source.zip` archive.\n' "$url" > notes.md
           while read -r tag; do
             if ! gh release view "$tag" >/dev/null 2>&1; then
+              flags=(--latest)
+              cp notes.md release-notes.md
+              if [[ "$tag" == *-testing ]]; then
+                flags=(--prerelease --latest=false)
+                printf '\nTesting / テスト版\n\n' >> release-notes.md
+                changes="plugins/${tag%-v*}/testing/changelog.txt"
+                if [[ -f "$changes" ]]; then cat "$changes" >> release-notes.md; fi
+              fi
               gh release create "$tag" "out/$tag/"* --title "${tag%-v*} v${tag##*-v}" \
-                --target "$tip" --latest --notes-file notes.md
+                --target "$tip" "${flags[@]}" --notes-file release-notes.md
             fi
             mkdir -p "download/$tag"
             gh release download "$tag" --dir "download/$tag"

@@ -1,0 +1,3 @@
+静止時に足が浮く場合の接地判定と、丸い足場での足の置き方・荷重配分を調整しました。ゲーム内での動作を検証中です。
+
+Improved support checks for floating feet and adjusted stance and weight distribution on rounded surfaces. In-game validation is ongoing.
