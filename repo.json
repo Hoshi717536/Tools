@@ -3,7 +3,8 @@
     "Author": "Hoshi",
     "Name": "StepFit",
     "InternalName": "StepFit",
-    "AssemblyVersion": "0.8.18.0",
+    "RepoUrl": "https://github.com/Hoshi717536/Tools",
+    "AssemblyVersion": "0.8.18.1",
     "Description": "足場に合わせて両足と姿勢を調整します。設定は /stepfit。\nAdjusts foot placement and posture to match the ground. Open settings with /stepfit.\nAGPL-3.0-or-later",
     "ApplicableVersion": "any",
     "Tags": [
@@ -18,15 +19,14 @@
     "IconUrl": "https://raw.githubusercontent.com/Hoshi717536/Tools/main/plugins/StepFit/icon.png",
     "Punchline": "足元の自動調整 / Automatic foot placement",
     "AcceptsFeedback": true,
-    "RepoUrl": "https://github.com/Hoshi717536/Tools",
-    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/StepFit-v0.8.18/StepFit-0.8.18.zip",
-    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/StepFit-v0.8.18/StepFit-0.8.18.zip",
+    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/StepFit-v0.8.18.1/StepFit-0.8.18.1.zip",
+    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/StepFit-v0.8.18.1/StepFit-0.8.18.1.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1797338774",
-    "TestingAssemblyVersion": "0.8.19.0",
+    "LastUpdate": "1797339768",
+    "TestingAssemblyVersion": "0.8.19.1",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/StepFit-v0.8.19-testing/StepFit-0.8.19.zip",
-    "TestingChangelog": "静止時に足が浮く場合の接地判定と、丸い足場での足の置き方・荷重配分を調整しました。ゲーム内での動作を検証中です。\n\nImproved support checks for floating feet and adjusted stance and weight distribution on rounded surfaces. In-game validation is ongoing."
+    "TestingChangelog": "静止時に足が浮く場合の接地判定と、丸い足場での足の置き方・荷重配分を調整しました。ゲーム内での動作を検証中です。\n\nImproved support checks for floating feet and adjusted stance and weight distribution on rounded surfaces. In-game validation is ongoing.",
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/StepFit-v0.8.19.1-testing/StepFit-0.8.19.1.zip"
   }
 ]
