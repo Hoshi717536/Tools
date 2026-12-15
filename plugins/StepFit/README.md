@@ -36,6 +36,12 @@ FFXIVクライアントの言語が日本語なら日本語、それ以外なら
 
 StepFit uses Japanese when the FFXIV client runs in Japanese and English for all other client languages.
 
+## 0.8.20.1 の変更点 / Changes in 0.8.20.1
+
+Dalamudの更新情報に0.8.20の変更履歴を追加し、GitHubのリリース説明にも反映しました。補正動作と設定は0.8.20と同じです。
+
+Restored the 0.8.20 changelog in the Dalamud update information and GitHub release notes. Foot placement and settings are unchanged.
+
 ## 0.8.20 の変更点 / Changes in 0.8.20
 
 - 左右に傾いた斜面では、つま先の向きと足首の角度を調整し、必要に応じて足幅を狭めます。

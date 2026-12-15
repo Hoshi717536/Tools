@@ -84,6 +84,9 @@ def package(repo, root=Path('.')):
                 continue
         require(meta.get('RepoUrl') == 'https://github.com/' + repo,
                 'Local manifest RepoUrl must match the catalog for testing opt-in')
+        changes = meta.get('Changelog')
+        require(isinstance(changes, str) and changes.strip(), 'Missing Changelog for ' + name)
+        require(changes == changes.strip() and '\r' not in changes, 'Use trimmed LF changelog text')
         short = ver.removesuffix('.0')
         tag = f'{name}-v{short}' + ('-testing' if testing else '')
         folder = out / tag
@@ -101,6 +104,8 @@ def package(repo, root=Path('.')):
             require(project.findtext('.//Version') == ver and project.findtext('.//Authors') == meta['Author'],
                     'Source version or author mismatch')
             require(z.read(name + '/source/src/Plugin.cs'), 'Missing source')
+            source_meta = json.loads(z.read(f'{name}/source/src/{manifest}'))
+            require(source_meta.get('Changelog') == changes, 'Source and runtime changelogs differ')
         source.write_bytes(source_path.read_bytes())
         binary = folder / f'{name}-{short}.zip'
         if not prefix:
@@ -118,11 +123,7 @@ def package(repo, root=Path('.')):
         if testing:
             stable.update(TestingAssemblyVersion=ver, TestingDalamudApiLevel=meta['DalamudApiLevel'],
                           DownloadLinkTesting=link, IsTestingExclusive=False)
-            changes = dist / 'changelog.txt'
-            if changes.is_file():
-                stable['TestingChangelog'] = changes.read_text(encoding='utf-8').strip()
-            else:
-                stable.pop('TestingChangelog', None)
+            stable['TestingChangelog'] = changes
         else:
             # Preserve an active, newer preview across intermediate stable releases.
             prior = current.get(name, {})
@@ -131,6 +132,10 @@ def package(repo, root=Path('.')):
                     if key in prior:
                         meta[key] = prior[key]
             current[name] = meta
+        # Keep release notes outside the directory uploaded as assets.
+        # Both distribution channels use the embedded manifest as the source.
+        label = 'テスト版 / Testing' if testing else '変更履歴 / Changelog'
+        (out / (tag + '.md')).write_text(f'## {label}\n\n{changes}\n', encoding='utf-8', newline='\n')
         updates.append((tag, binary, source))
     index = out / 'repo.json'
     index.write_text(json.dumps(list(current.values()), ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')

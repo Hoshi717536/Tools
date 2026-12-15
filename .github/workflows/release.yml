@@ -39,18 +39,18 @@ jobs:
           tip=$(git rev-parse HEAD)
           printf 'Dalamud カスタムリポジトリ / Custom plugin repository\n\n%s\n\nソースとテストは別添の `-source.zip` に収録しています。\n\nSource and tests are in the separate `-source.zip` archive.\n' "$url" > notes.md
           while read -r tag; do
+            test -s "out/$tag.md"
+            { cat "out/$tag.md"; printf '\n'; cat notes.md; } > release-notes.md
             if ! gh release view "$tag" >/dev/null 2>&1; then
               flags=(--latest)
-              cp notes.md release-notes.md
               if [[ "$tag" == *-testing ]]; then
                 flags=(--prerelease --latest=false)
-                printf '\nTesting / テスト版\n\n' >> release-notes.md
-                changes="plugins/${tag%-v*}/testing/changelog.txt"
-                if [[ -f "$changes" ]]; then cat "$changes" >> release-notes.md; fi
               fi
               gh release create "$tag" "out/$tag/"* --title "${tag%-v*} v${tag##*-v}" \
                 --target "$tip" "${flags[@]}" --notes-file release-notes.md
             fi
+            test "$(gh release view "$tag" --json body --jq .body | tr -d '\r')" = "$(cat release-notes.md)"
+            echo "Verified changelog for $tag"
             mkdir -p "download/$tag"
             gh release download "$tag" --dir "download/$tag"
             for file in "out/$tag/"*; do
@@ -62,6 +62,19 @@ jobs:
               echo "Verified ${file##*/}"
             done
           done < tags.txt
+          # Supply the omitted notes once, without replacing any published asset.
+          if grep -Fxq 'StepFit-v0.8.20.1' tags.txt; then
+            old=StepFit-v0.8.20
+            awk '/^## 0\.8\.20 / {printSection=1; print; next} /^## / {printSection=0} printSection' plugins/StepFit/README.md > previous.md
+            grep -q 'Enable in duties' previous.md
+            cat notes.md >> previous.md
+            prior=$(gh release view "$old" --json body --jq .body | tr -d '\r')
+            if [[ "$prior" == "$(cat notes.md)" ]]; then
+              gh release edit "$old" --notes-file previous.md
+            fi
+            test "$(gh release view "$old" --json body --jq .body | tr -d '\r')" = "$(cat previous.md)"
+            echo "Verified changelog for $old"
+          fi
           if ! cmp -s repo.json out/repo.json; then
             gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/repo.json" \
               -f message="Update Dalamud plugin catalog" -f branch=main \
