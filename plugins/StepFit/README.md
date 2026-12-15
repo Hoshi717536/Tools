@@ -18,6 +18,12 @@ https://raw.githubusercontent.com/Hoshi717536/Tools/main/repo.json
 1. In Dalamud settings, add the URL above to **Custom Plugin Repositories**, enable it and save.
 2. Search for **StepFit** in the plugin installer. Use the same installer for updates.
 
+## テスト版 / Testing
+
+通常版とテスト版は上記の同じURLで配布します。テスト版を希望する場合は、Dalamudのテスト版受信を有効にし、インストール済みのStepFitを右クリックして **Receive plugin testing versions** をオンにしてください。項目が灰色の場合は、先に通常版を0.8.18.1以降に更新してください。
+
+Both channels use the same URL. To try previews, enable plugin testing in Dalamud, then right-click StepFit under installed plugins and select **Receive plugin testing versions**. If the option is disabled, first update to stable 0.8.18.1 or later.
+
 ## 操作 / Commands
 
 | コマンド / Command | 操作 | Action |
@@ -30,17 +36,17 @@ FFXIVクライアントの言語が日本語なら日本語、それ以外なら
 
 StepFit uses Japanese when the FFXIV client runs in Japanese and English for all other client languages.
 
-## テスト版 / Testing
-
-通常版とテスト版は上記の同じURLで配布します。テスト版を希望する場合は、Dalamudのテスト版受信を有効にし、インストール済みのStepFitを右クリックして **Receive plugin testing versions** をオンにしてください。通常版を使う場合は変更不要です。
-
-Both channels use the same URL. To try previews, enable plugin testing in Dalamud, then right-click StepFit under installed plugins and select **Receive plugin testing versions**. Leave it off to stay on stable releases.
-
-## 0.8.19 テスト版の変更点 / Changes in 0.8.19 testing
+## 0.8.19.1 テスト版の変更点 / Changes in 0.8.19.1 testing
 
 静止時、両足の衝突面より下に表示モデルがある場合は、靴底を支えられるか、両脚を下ろす空間があるかを確認します。丸い足場では頂点付近に両足を前後に置く姿勢を優先し、同じ足場の急斜面側だけに体重が偏る姿勢を避けます。設定の追加はありません。
 
 While standing still, StepFit checks the visible surface below a pair of collision contacts for sole support and clearance. On rounded surfaces it tries a staggered stance near the crest first and avoids relying on a steep flank while the other foot barely touches the top. No new settings are required.
+
+## 0.8.18.1 の変更点 / Changes in 0.8.18.1
+
+配布一覧とインストール済みプラグインのリポジトリURLを統一し、テスト版の受信設定に対応しました。接地処理は0.8.18と同じです。
+
+The installed manifest now matches the repository URL in the catalog so that the testing option is available. Foot placement is unchanged from 0.8.18.
 
 ## 0.8.18 の変更点 / Changes in 0.8.18
 

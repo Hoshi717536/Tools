@@ -82,6 +82,8 @@ def package(repo, root=Path('.')):
             require(number >= previous, 'Version rollback for ' + name)
             if number == previous:
                 continue
+        require(meta.get('RepoUrl') == 'https://github.com/' + repo,
+                'Local manifest RepoUrl must match the catalog for testing opt-in')
         short = ver.removesuffix('.0')
         tag = f'{name}-v{short}' + ('-testing' if testing else '')
         folder = out / tag
