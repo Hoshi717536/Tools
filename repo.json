@@ -56,9 +56,9 @@
     "Author": "Hoshi",
     "Name": "BMR Precision",
     "InternalName": "BmrPrecision",
-    "AssemblyVersion": "0.4.0.90",
-    "Description": "BossMod Rebornの移動経路、退避のタイミング、敵との距離を調整します。Rotation Solver Rebornとの連携で移動技による接近にも対応します。設定は /bmrprecision。\nAdjust movement, dodge timing and target distance in BossMod Reborn. Optional Rotation Solver Reborn integration for gap closers. Settings: /bmrprecision.",
-    "Punchline": "BMRの移動評価と退避タイミングを調整",
+    "AssemblyVersion": "0.4.0.91",
+    "Description": "Hoshi製の非公式拡張です。Combat Rebornの公式製品ではありません。\nBossMod Rebornの移動経路、退避のタイミング、敵との距離を調整します。Rotation Solver Rebornとの連携で移動技による接近にも対応します。設定は /bmrprecision。\nAn independent add-on by Hoshi, not affiliated with Combat Reborn. Adjust movement, dodge timing and target distance in BossMod Reborn. Optional Rotation Solver Reborn integration for gap closers. Settings: /bmrprecision.",
+    "Punchline": "Hoshi製・非公式｜BMRの移動評価と退避タイミングを調整",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadPriority": -30,
@@ -68,15 +68,15 @@
       "navigation"
     ],
     "RepoUrl": "https://github.com/Hoshi717536/Tools",
-    "IconUrl": "https://raw.githubusercontent.com/Hoshi717536/Tools/main/packages/BmrPrecision/icon.png",
+    "IconUrl": "https://raw.githubusercontent.com/Hoshi717536/Tools/main/packages/BmrPrecision/0.4.0.91/icon.png",
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
-    "Changelog": "0.4.0.90\nHoshiリポジトリでの初回公開。設定は /bmrprecision。\nFirst release in the Hoshi repository. Settings: /bmrprecision.",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Hoshi717536/Tools/b6b0714bf7f5bd76c483fdafdcc9bee036f3da15/packages/BmrPrecision/0.4.0.90/BmrPrecision-0.4.0.90.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Hoshi717536/Tools/b6b0714bf7f5bd76c483fdafdcc9bee036f3da15/packages/BmrPrecision/0.4.0.90/BmrPrecision-0.4.0.90.zip",
+    "Changelog": "0.4.0.91\n同梱ライブラリの権利表示を補完し、独自アイコンと非公式表記に更新しました。動作変更はありません。\nAdded third-party notices, an independent icon and an affiliation disclaimer. No gameplay changes.",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Hoshi717536/Tools/74638d68b40df2ed046bdf72b538ecc73bc6209c/packages/BmrPrecision/0.4.0.91/BmrPrecision-0.4.0.91.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Hoshi717536/Tools/74638d68b40df2ed046bdf72b538ecc73bc6209c/packages/BmrPrecision/0.4.0.91/BmrPrecision-0.4.0.91.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1797353330"
+    "LastUpdate": "1797354415"
   }
 ]
