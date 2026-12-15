@@ -53,12 +53,18 @@ def package(repo, root=Path('.')):
                 f'{name} needs both {name}.zip and source.zip')
         dll, manifest = name + '.dll', name + '.json'
         required = {dll, manifest, 'README.md', 'NOTICE.md', 'LICENSE.txt'}
+        if name == 'BmrPrecision':
+            required.update({'0Harmony.dll', 'Harmony-LICENSE.txt', 'THIRD-PARTY-NOTICES.txt'})
         with ZipFile(binary_path) as z:
             prefix = name + '/' if name + '/' + manifest in z.namelist() else ''
             names = [p for p in z.namelist() if p != name + '/']
             require(len(names) == len(set(names)) and all(p.startswith(prefix) for p in names), 'Invalid ZIP layout')
             files = {p[len(prefix):]: z.read(p) for p in names}
             require(required <= files.keys() <= required | {name + '.deps.json'}, 'Unexpected runtime files')
+            if name == 'BmrPrecision':
+                require(hashlib.sha256(files['0Harmony.dll']).hexdigest() ==
+                        '0e6b8ffe77e90a7f9a52cfafd1a71049527b9a06709212628e8053f8e0652e04',
+                        'Unexpected Harmony build')
             stamp = z.getinfo(prefix + dll).date_time
         meta = json.loads(files[manifest].decode('utf-8-sig'))
         require(meta['InternalName'] == name and meta['Author'] == 'Hoshi', 'Invalid plugin or author')
@@ -97,7 +103,13 @@ def package(repo, root=Path('.')):
             for path in z.namelist():
                 require(path.startswith(name + '/') and '..' not in path.split('/') and chr(92) not in path
                         and not path.lower().endswith(('.dll', '.exe', '.pdb')), 'Unexpected source file')
-            for document in ('LICENSE.txt', 'NOTICE.md'):
+            documents = ['LICENSE.txt', 'NOTICE.md']
+            if name == 'BmrPrecision':
+                documents.extend(['Harmony-LICENSE.txt', 'THIRD-PARTY-NOTICES.txt'])
+                for item in ('source/HarmonyBuild/Build.csproj', 'source/HarmonyBuild/Program.cs',
+                             'source/src/Compatibility/native-contracts.json', 'build.ps1', 'verify.ps1'):
+                    require(z.read(name + '/' + item), 'Missing build input: ' + item)
+            for document in documents:
                 require(files[document].strip() and z.read(name + '/' + document) == files[document],
                         document + ' missing or inconsistent')
             project = ElementTree.fromstring(z.read(f'{name}/source/src/{name}.csproj'))
