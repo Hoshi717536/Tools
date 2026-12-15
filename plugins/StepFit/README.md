@@ -30,6 +30,20 @@ FFXIVクライアントの言語が日本語なら日本語、それ以外なら
 
 StepFit uses Japanese when the FFXIV client runs in Japanese and English for all other client languages.
 
+## 0.8.18 の変更点 / Changes in 0.8.18
+
+プラグインの更新や再有効化後に、アニメーション更新の確認で補正が停止する問題を修正しました。
+
+初回は足元の補正が有効で、左右の足場を示す線と記号は非表示です。確認したい場合は `/stepfit` で「足場を表示」をオンにしてください。更新時は保存済みの表示設定を引き継ぎます。
+
+設定画面で家具・庭具の再測定中にメッセージが点滅し、操作項目が上下する問題を修正しました。「接地の状態」は常に表示され、枠内をスクロールして測定値を確認できます。
+
+This update fixes a check that could stop adjustments after updating or re-enabling StepFit.
+
+On first installation, foot placement is active and the ground markers are hidden. To see the markers, enable **Show footholds (L / R)** in `/stepfit`. Updates preserve your saved preference.
+
+Rescanning furnishings no longer flashes a warning or moves the controls. **Ground contact** stays visible in a fixed-height panel. Scroll inside the panel to see more measurements.
+
 ## 足場の測定 / Surface detection
 
 補正中は地形・家具・庭具のモデルを直接測定し、ゲーム内の衝突判定を併用します。旧版で直接測定をオフにしていた場合も同じ動作になります。画面深度の読み取りは行いません。
