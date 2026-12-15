@@ -1,4 +1,8 @@
-# BMR Precision
+# BMR Precision — 旧配布先 / Archive
+
+**[現在の配布ページ / Current plugin page](../../plugins/BmrPrecision/)** · [GitHub Releases](https://github.com/Hoshi717536/Tools/releases)
+
+以下は旧版の記録です。現在の配布・更新は上記リンクをご利用ください。 / Historical notes follow. Use the links above for current downloads.
 
 <img src="icon.png" alt="BMR Precision" width="96" height="96">
 
@@ -27,4 +31,4 @@ Please update from 0.4.0.90 for the complete notices and new icon. No changes to
 
 Add the URL above to Dalamud's custom plugin repositories, enable it and save. Install **BMR Precision** and use `/bmrprecision` to configure movement, target distance and dodge timing. Movement control requires Automovement in BossMod Reborn.
 
-[同梱ライブラリのライセンス / Third-party licenses](THIRD-PARTY-NOTICES.txt) · [ZIP 0.4.0.91](0.4.0.91/BmrPrecision-0.4.0.91.zip) · [配布物について / Notices](NOTICE.md)
+[同梱ライブラリのライセンス / Third-party licenses](THIRD-PARTY-NOTICES.txt) · [本体・ソース / Plugin & source](../../plugins/BmrPrecision/) · [配布物について / Notices](NOTICE.md)
