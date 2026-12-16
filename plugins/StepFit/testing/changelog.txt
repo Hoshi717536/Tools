@@ -1,3 +1,3 @@
-静止時に足が浮く場合の接地判定と、丸い足場での足の置き方・荷重配分を調整しました。ゲーム内での動作を検証中です。
+Simple Heelsとの自動連携を追加しました。靴の高さはSimple Heelsに任せ、StepFitは地形に合わせて姿勢を補正します。追加設定は不要です。連携時は設定画面に靴の補正値を表示します。ゲーム内の併用動作は検証中です。
 
-Improved support checks for floating feet and adjusted stance and weight distribution on rounded surfaces. In-game validation is ongoing.
+Added automatic Simple Heels integration. Simple Heels controls footwear height while StepFit adjusts the pose to the terrain. No setup is required. The settings window shows the reported shoe offset when linked. In-game validation is ongoing.
