@@ -77,6 +77,10 @@
     "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.94/BmrPrecision-0.4.0.94.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1797437362"
+    "LastUpdate": "1797437362",
+    "TestingAssemblyVersion": "0.4.0.95",
+    "TestingDalamudApiLevel": 15,
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.95-testing/BmrPrecision-0.4.0.95.zip",
+    "TestingChangelog": "0.4.0.95 テスト版 / Testing\n時間差の範囲攻撃で、次の退避先に向かう際に回避済みの範囲へ戻って被弾する問題を修正。先の判定を待っても次の退避が間に合う場合に、安全な位置を維持します。\nAvoid re-entering an unresolved attack from a safe position when there is still time to reach safety for the next wave."
   }
 ]
