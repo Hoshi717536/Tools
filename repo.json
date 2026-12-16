@@ -4,7 +4,7 @@
     "Name": "StepFit",
     "InternalName": "StepFit",
     "RepoUrl": "https://github.com/Hoshi717536/Tools",
-    "AssemblyVersion": "0.8.20.1",
+    "AssemblyVersion": "0.8.21.0",
     "Description": "足場に合わせて両足と姿勢を調整します。設定は /stepfit。\nAdjusts foot placement and posture to match the ground. Open settings with /stepfit.\nAGPL-3.0-or-later",
     "ApplicableVersion": "any",
     "Tags": [
@@ -19,16 +19,12 @@
     "IconUrl": "https://raw.githubusercontent.com/Hoshi717536/Tools/main/plugins/StepFit/icon.png",
     "Punchline": "足元の自動調整 / Automatic foot placement",
     "AcceptsFeedback": true,
-    "Changelog": "0.8.20.1\n変更履歴を追加しました。補正動作と設定は0.8.20と同じです。\n\n0.8.20\n・斜面に合わせてつま先の向き、足首の角度、足幅を調整します。\n・段差では上下に片足ずつ置ける安定した姿勢を優先します。\n・静止時の足の浮きやめり込みを修正し、丸い足場での接地と荷重配分を改善しました。\n・「コンテンツ中も有効」を追加しました。初期値はオフです。オンでも戦闘中とカットシーン中は一時停止します。\n\n0.8.20.1\nAdded the missing changelog. Foot placement and settings are unchanged from 0.8.20.\n\n0.8.20\n- Adjust toe direction, ankle angles and stance width on slopes.\n- Prefer a stable stance with one foot on each level of a step.\n- Fix floating and sinking feet at rest and improve contact and weight distribution on rounded surfaces.\n- Add “Enable in duties” (off by default). Combat and cutscenes still pause adjustment.",
-    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/StepFit-v0.8.20.1/StepFit-0.8.20.1.zip",
-    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/StepFit-v0.8.20.1/StepFit-0.8.20.1.zip",
+    "Changelog": "Simple Heelsとの自動連携を追加しました。靴の高さはSimple Heelsに任せ、StepFitは地形に合わせて姿勢を補正します。追加設定は不要です。連携時は設定画面に靴の補正値を表示します。\n\nAdded automatic Simple Heels integration. Simple Heels controls footwear height while StepFit adjusts the pose to the terrain. No setup is required. The settings window shows the reported shoe offset when linked.",
+    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/StepFit-v0.8.21/StepFit-0.8.21.zip",
+    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/StepFit-v0.8.21/StepFit-0.8.21.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1797344064",
-    "TestingAssemblyVersion": "0.8.21.0",
-    "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/StepFit-v0.8.21-testing/StepFit-0.8.21.zip",
-    "TestingChangelog": "Simple Heelsとの自動連携を追加しました。靴の高さはSimple Heelsに任せ、StepFitは地形に合わせて姿勢を補正します。追加設定は不要です。連携時は設定画面に靴の補正値を表示します。ゲーム内の併用動作は検証中です。\n\nAdded automatic Simple Heels integration. Simple Heels controls footwear height while StepFit adjusts the pose to the terrain. No setup is required. The settings window shows the reported shoe offset when linked. In-game validation is ongoing."
+    "LastUpdate": "1797432392"
   },
   {
     "Author": "Hoshi",
