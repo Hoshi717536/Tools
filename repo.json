@@ -56,7 +56,7 @@
     "Author": "Hoshi",
     "Name": "BMR Precision",
     "InternalName": "BmrPrecision",
-    "AssemblyVersion": "0.4.0.92",
+    "AssemblyVersion": "0.4.0.93",
     "Description": "Hoshi製の非公式拡張です。Combat Rebornの公式製品ではありません。\nBossMod Rebornの移動経路、退避のタイミング、敵との距離を調整します。Rotation Solver Rebornとの連携で移動技による接近にも対応します。設定は /bmrprecision。\nAn independent add-on by Hoshi, not affiliated with Combat Reborn. Adjust movement, dodge timing and target distance in BossMod Reborn. Optional Rotation Solver Reborn integration for gap closers. Settings: /bmrprecision.\nAGPL-3.0-or-later",
     "Punchline": "Hoshi製・非公式｜BMRの移動評価と退避タイミングを調整",
     "ApplicableVersion": "any",
@@ -72,11 +72,11 @@
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
-    "Changelog": "0.4.0.92\nGitHub Releasesで配布版のソースを公開しました。互換性確認用データの保存形式を変更しました。\nDistribution source is now available on GitHub Releases. Compatibility checks use compact fingerprints.",
-    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.92/BmrPrecision-0.4.0.92.zip",
-    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.92/BmrPrecision-0.4.0.92.zip",
+    "Changelog": "0.4.0.93\nDaily Routines の初期化と競合する接続方式を変更。設定のスクロール中も閉じるボタンを表示し、折り畳み・展開ボタンの位置を固定しました。旧版を使用中の場合は更新後にゲームを一度再起動してください。\nAvoid process-wide JIT interception. Keep window controls visible and anchored. Restart the game once after upgrading.",
+    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.93/BmrPrecision-0.4.0.93.zip",
+    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.93/BmrPrecision-0.4.0.93.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1797387374"
+    "LastUpdate": "1797435044"
   }
 ]
