@@ -77,6 +77,10 @@
     "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.96/BmrPrecision-0.4.0.96.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1797460494"
+    "LastUpdate": "1797460494",
+    "TestingAssemblyVersion": "0.4.0.97",
+    "TestingDalamudApiLevel": 15,
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.97-testing/BmrPrecision-0.4.0.97.zip",
+    "TestingChangelog": "0.4.0.97\n時間差攻撃の退避中に細かく動いたり、急に進路を変えたりする問題を改善しました。新しい予兆には、安全な場合に限り現在の経路を延長して対応します。\nReduce stuttering and abrupt turns during staggered attacks. Extend the current route for new telegraphs when safe."
   }
 ]
