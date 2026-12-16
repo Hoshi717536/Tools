@@ -2,7 +2,7 @@
 
 <img src="icon.png" alt="BMR Precision" width="96" height="96">
 
-**0.4.0.93 · Hoshi · Dalamud API 15 · AGPL-3.0-or-later**
+**0.4.0.94 · Hoshi · Dalamud API 15 · AGPL-3.0-or-later**
 
 BossMod Reborn の自動移動を調整する、Hoshi 製の独立したプラグインです。Combat Reborn チームの公式製品ではありません。
 
@@ -23,14 +23,14 @@ https://raw.githubusercontent.com/Hoshi717536/Tools/main/repo.json
 
 BMR Precision is an independent add-on by Hoshi, not an official Combat Reborn release. Install BossMod Reborn first. Rotation Solver Reborn is needed for the optional gap-closer integration.
 
-Restart the game once after upgrading from an earlier version.
+If upgrading from 0.4.0.92 or earlier, restart the game once.
 
 Add the URL above to Dalamud's custom plugin repositories, enable it and save. Install **BMR Precision** and use `/bmrprecision` to configure movement, target distance and dodge timing. Movement control requires Automovement in BossMod Reborn.
 
-## 0.4.0.93
+## 0.4.0.94
 
-[Releases](https://github.com/Hoshi717536/Tools/releases/tag/BmrPrecision-v0.4.0.93) · [本体 / Plugin](https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.93/BmrPrecision-0.4.0.93.zip) · [ソース / Source](https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.93/BmrPrecision-0.4.0.93-source.zip)
+[Releases](https://github.com/Hoshi717536/Tools/releases/tag/BmrPrecision-v0.4.0.94) · [本体 / Plugin](https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.94/BmrPrecision-0.4.0.94.zip) · [ソース / Source](https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.94/BmrPrecision-0.4.0.94-source.zip)
 
-Daily Routines の初期化と競合するプロセス全体への接続を廃止しました。旧版からの更新時はゲームを一度再起動してください。設定をスクロールしても閉じるボタンが残り、折り畳み・展開時も右上のボタン位置を維持します。第三者ライブラリの条件は同梱の `THIRD-PARTY-NOTICES.txt` を参照してください。
+新規導入時は設定画面の8項目をすべてONにします。判定マージン0.40秒、予備退避の加算0.00秒、希望距離−24.00m、許容幅±25.00m、退避用移動技優先です。保存済みの設定は変更しません。第三者ライブラリの条件は同梱の `THIRD-PARTY-NOTICES.txt` を参照してください。
 
-Removed process-wide JIT interception to avoid a conflict during Daily Routines initialization. Settings now scroll below a fixed header. Folding keeps the controls in place. Third-party terms are included in `THIRD-PARTY-NOTICES.txt`.
+New installations enable all eight options with a 0.40 s safety margin, 0.00 s extra retreat time, a target distance of −24.00 m ±25.00 m and priority for escape skills. Saved settings are unchanged. Third-party terms are included in `THIRD-PARTY-NOTICES.txt`.
