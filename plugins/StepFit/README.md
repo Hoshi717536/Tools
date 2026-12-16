@@ -36,6 +36,16 @@ FFXIVクライアントの言語が日本語なら日本語、それ以外なら
 
 StepFit uses Japanese when the FFXIV client runs in Japanese and English for all other client languages.
 
+## 0.8.21 の変更点 / Changes in 0.8.21
+
+Simple Heelsとの自動連携を追加しました。靴の高さはSimple Heelsに任せ、StepFitは地形に合わせて姿勢を補正します。追加設定は不要です。連携時は設定画面に靴の補正値を表示します。
+
+Added automatic Simple Heels integration. Simple Heels controls footwear height while StepFit adjusts the pose to the terrain. No setup is required. The settings window shows the reported shoe offset when linked.
+
+Simple Heelsは任意です。靴の高さをStepFitの「靴底の微調整」にも設定している場合は、重複分を取り除いてください。足場データの `shoeMm` はSimple Heelsが通知した靴の設定値、`externalMm` は連携中の描画位置の高さ、`bodyMm` はStepFitの地形補正です。一時的な上書きや装備変更の直後は、設定値と描画位置が異なる場合があります。
+
+Simple Heels is optional. If you previously compensated for the same footwear manually in StepFit, remove the duplicate trim. In the terrain report, `shoeMm` is the configured footwear height, `externalMm` is the observed draw offset while linked and `bodyMm` is the terrain correction. Temporary overrides and equipment transitions can produce different configured and rendered offsets.
+
 ## 0.8.20.1 の変更点 / Changes in 0.8.20.1
 
 Dalamudの更新情報に0.8.20の変更履歴を追加し、GitHubのリリース説明にも反映しました。補正動作と設定は0.8.20と同じです。
