@@ -24,7 +24,11 @@
     "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/StepFit-v0.8.20.1/StepFit-0.8.20.1.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1797344064"
+    "LastUpdate": "1797344064",
+    "TestingAssemblyVersion": "0.8.21.0",
+    "TestingDalamudApiLevel": 15,
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/StepFit-v0.8.21-testing/StepFit-0.8.21.zip",
+    "TestingChangelog": "Simple Heelsとの自動連携を追加しました。靴の高さはSimple Heelsに任せ、StepFitは地形に合わせて姿勢を補正します。追加設定は不要です。連携時は設定画面に靴の補正値を表示します。ゲーム内の併用動作は検証中です。\n\nAdded automatic Simple Heels integration. Simple Heels controls footwear height while StepFit adjusts the pose to the terrain. No setup is required. The settings window shows the reported shoe offset when linked. In-game validation is ongoing."
   },
   {
     "Author": "Hoshi",
