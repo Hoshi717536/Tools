@@ -2,7 +2,7 @@
 
 <img src="icon.png" alt="BMR Precision" width="96" height="96">
 
-**0.4.0.92 · Hoshi · Dalamud API 15 · AGPL-3.0-or-later**
+**0.4.0.93 · Hoshi · Dalamud API 15 · AGPL-3.0-or-later**
 
 BossMod Reborn の自動移動を調整する、Hoshi 製の独立したプラグインです。Combat Reborn チームの公式製品ではありません。
 
@@ -23,14 +23,14 @@ https://raw.githubusercontent.com/Hoshi717536/Tools/main/repo.json
 
 BMR Precision is an independent add-on by Hoshi, not an official Combat Reborn release. Install BossMod Reborn first. Rotation Solver Reborn is needed for the optional gap-closer integration.
 
-Please update from 0.4.0.90 for the complete notices and new icon. No changes to plugin behavior.
+Restart the game once after upgrading from an earlier version.
 
 Add the URL above to Dalamud's custom plugin repositories, enable it and save. Install **BMR Precision** and use `/bmrprecision` to configure movement, target distance and dodge timing. Movement control requires Automovement in BossMod Reborn.
 
-## 0.4.0.92
+## 0.4.0.93
 
-[Releases](https://github.com/Hoshi717536/Tools/releases/tag/BmrPrecision-v0.4.0.92) · [本体 / Plugin](https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.92/BmrPrecision-0.4.0.92.zip) · [ソース / Source](https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.92/BmrPrecision-0.4.0.92-source.zip)
+[Releases](https://github.com/Hoshi717536/Tools/releases/tag/BmrPrecision-v0.4.0.93) · [本体 / Plugin](https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.93/BmrPrecision-0.4.0.93.zip) · [ソース / Source](https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.93/BmrPrecision-0.4.0.93-source.zip)
 
-配布版のソースとビルド手順を公開しました。互換性確認用データをハッシュ形式に変更しています。第三者ライブラリの条件は同梱の `THIRD-PARTY-NOTICES.txt` を参照してください。
+Daily Routines の初期化と競合するプロセス全体への接続を廃止しました。旧版からの更新時はゲームを一度再起動してください。設定をスクロールしても閉じるボタンが残り、折り畳み・展開時も右上のボタン位置を維持します。第三者ライブラリの条件は同梱の `THIRD-PARTY-NOTICES.txt` を参照してください。
 
-Source and build instructions are available in the separate source archive. Compatibility checks use compact fingerprints. Third-party terms are included in `THIRD-PARTY-NOTICES.txt`.
+Removed process-wide JIT interception to avoid a conflict during Daily Routines initialization. Settings now scroll below a fixed header. Folding keeps the controls in place. Third-party terms are included in `THIRD-PARTY-NOTICES.txt`.
