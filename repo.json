@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1797504246",
-    "TestingAssemblyVersion": "0.4.2.3",
+    "TestingAssemblyVersion": "0.4.2.4",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2.3-testing/BmrPrecision-0.4.2.3.zip",
-    "TestingChangelog": "0.4.2.3\n自分対象の直線頭割りで味方の集合に合わせて向きを再評価します。退避後の移動先の揺れと不要な経路探索・待機時の計測負荷を抑えます。\nReassess self-targeted line stacks as allies gather. Reduce approach oscillation, redundant searches and idle tracing."
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2.4-testing/BmrPrecision-0.4.2.4.zip",
+    "TestingChangelog": "0.4.2.4\n重複範囲の退避で時間に余裕のある経路を優先し、再加速に備えて出発します。退避完了後に外周制限だけで待機が続く問題を修正しました。\nPrefer exits with more time to spare and reserve time for reacceleration. Release completed evasions when only permanent boundaries remain."
   }
 ]
