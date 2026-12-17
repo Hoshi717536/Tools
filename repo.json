@@ -56,7 +56,7 @@
     "Author": "Hoshi",
     "Name": "BMR Precision",
     "InternalName": "BmrPrecision",
-    "AssemblyVersion": "0.4.0.96",
+    "AssemblyVersion": "0.4.1.0",
     "Description": "Hoshi製の非公式拡張です。Combat Rebornの公式製品ではありません。\nBossMod Rebornの移動経路、退避のタイミング、敵との距離を調整します。Rotation Solver Rebornとの連携で移動技による接近にも対応します。設定は /bmrprecision。\nAn independent add-on by Hoshi, not affiliated with Combat Reborn. Adjust movement, dodge timing and target distance in BossMod Reborn. Optional Rotation Solver Reborn integration for gap closers. Settings: /bmrprecision.\nAGPL-3.0-or-later",
     "Punchline": "Hoshi製・非公式｜BMRの移動評価と退避タイミングを調整",
     "ApplicableVersion": "any",
@@ -72,15 +72,15 @@
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
-    "Changelog": "0.4.0.96\n時間差の範囲攻撃や頭割りの判定時刻を考慮し、移動途中の再探索で直近の範囲内へ進む問題を修正しました。\nPlan movement and waits by impact time so a later stack does not draw you back into an imminent attack during replanning.",
-    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.96/BmrPrecision-0.4.0.96.zip",
-    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.96/BmrPrecision-0.4.0.96.zip",
+    "Changelog": "0.4.1.0\n重大な障害以外のログ出力を停止し、旧版の自動生成ログを整理します。手動の記録は保持します。\nOnly critical errors are logged. Legacy automatic traces are removed; manual recordings are retained.",
+    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.1/BmrPrecision-0.4.1.zip",
+    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.1/BmrPrecision-0.4.1.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1797460494",
-    "TestingAssemblyVersion": "0.4.0.99",
+    "LastUpdate": "1797504246",
+    "TestingAssemblyVersion": "0.4.2.0",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.99-testing/BmrPrecision-0.4.0.99.zip",
-    "TestingChangelog": "0.4.0.99\n時間差の範囲攻撃で、先に消える予兆を待って通れる経路を候補に残し、不要な往復や再探索を抑えます。移動技・スプリント・転送後も、後続の攻撃や頭割りに間に合うかを確認します。\nRoutes can wait for earlier attacks to resolve, reducing unnecessary reversals and repeat searches. Movement skills, Sprint and teleports now account for later attacks and stack deadlines."
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2-testing/BmrPrecision-0.4.2.zip",
+    "TestingChangelog": "0.4.2.0\n戦闘中の接続確認の重複を減らし、予兆がある際の通常接近と退避の二重処理を抑えました。\nReduced repeated connection checks and redundant approach processing during hazard avoidance."
   }
 ]
