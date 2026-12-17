@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1797504246",
-    "TestingAssemblyVersion": "0.4.2.2",
+    "TestingAssemblyVersion": "0.4.2.3",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2.2-testing/BmrPrecision-0.4.2.2.zip",
-    "TestingChangelog": "0.4.2.2\n時間差攻撃では、後続の予兆を避けられる場所を最終段から逆算して退避先を選びます。新たな予兆で経路が成立しなくなった場合、緊急移動の再評価待ちを短縮します。\nSelect escape routes by working backwards from later attacks. Reassess emergency movement sooner when a new warning invalidates the route."
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2.3-testing/BmrPrecision-0.4.2.3.zip",
+    "TestingChangelog": "0.4.2.3\n自分対象の直線頭割りで味方の集合に合わせて向きを再評価します。退避後の移動先の揺れと不要な経路探索・待機時の計測負荷を抑えます。\nReassess self-targeted line stacks as allies gather. Reduce approach oscillation, redundant searches and idle tracing."
   }
 ]
