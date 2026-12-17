@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1797460494",
-    "TestingAssemblyVersion": "0.4.0.98",
+    "TestingAssemblyVersion": "0.4.0.99",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.98-testing/BmrPrecision-0.4.0.98.zip",
-    "TestingChangelog": "0.4.0.98\n着弾時刻と移動時間をまとめて評価し、希望距離と方向指定を優先します。希望距離を守れない場合も、可能な限りMax内に留まります。独立した予備退避設定を廃止し、加算余裕を3次元経路に統合しました。\nRoutes now account for impact and travel times together. They prioritize preferred distance and positionals, then stay within Max when safe. Extra time is part of route planning instead of a separate pre-dodge setting."
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.0.99-testing/BmrPrecision-0.4.0.99.zip",
+    "TestingChangelog": "0.4.0.99\n時間差の範囲攻撃で、先に消える予兆を待って通れる経路を候補に残し、不要な往復や再探索を抑えます。移動技・スプリント・転送後も、後続の攻撃や頭割りに間に合うかを確認します。\nRoutes can wait for earlier attacks to resolve, reducing unnecessary reversals and repeat searches. Movement skills, Sprint and teleports now account for later attacks and stack deadlines."
   }
 ]
