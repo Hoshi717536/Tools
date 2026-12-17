@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1797504246",
-    "TestingAssemblyVersion": "0.4.2.4",
+    "TestingAssemblyVersion": "0.4.2.5",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2.4-testing/BmrPrecision-0.4.2.4.zip",
-    "TestingChangelog": "0.4.2.4\n重複範囲の退避で時間に余裕のある経路を優先し、再加速に備えて出発します。退避完了後に外周制限だけで待機が続く問題を修正しました。\nPrefer exits with more time to spare and reserve time for reacceleration. Release completed evasions when only permanent boundaries remain."
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2.5-testing/BmrPrecision-0.4.2.5.zip",
+    "TestingChangelog": "0.4.2.5\n退避中に停止幅を含めて安全を確保できた場合、希望距離や方向指定を維持できる途中地点で止まり、必要以上に遠くへ移動しないようにしました。\nStop earlier along an escape route when the remaining hazards, stopping distance and combat positioning allow it."
   }
 ]
