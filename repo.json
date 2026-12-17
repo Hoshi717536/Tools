@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1797504246",
-    "TestingAssemblyVersion": "0.4.2.0",
+    "TestingAssemblyVersion": "0.4.2.1",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2-testing/BmrPrecision-0.4.2.zip",
-    "TestingChangelog": "0.4.2.0\n戦闘中の接続確認の重複を減らし、予兆がある際の通常接近と退避の二重処理を抑えました。\nReduced repeated connection checks and redundant approach processing during hazard avoidance."
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2.1-testing/BmrPrecision-0.4.2.1.zip",
+    "TestingChangelog": "0.4.2.1\n徒歩・スプリント・移動技・緊急移動で予兆を抜ける期限の判定を統一。退避中の往復と障害物付近の停止を抑え、重複する処理を削減しました。\nUnified hazard exit deadlines for walking, sprinting, movement skills and emergency movement. Reduced reversals, stalls near obstacles and redundant checks."
   }
 ]
