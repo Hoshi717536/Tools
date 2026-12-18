@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1797504246",
-    "TestingAssemblyVersion": "0.4.2.10",
+    "TestingAssemblyVersion": "0.4.2.11",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2.10-testing/BmrPrecision-0.4.2.10.zip",
-    "TestingChangelog": "0.4.2.10\n退避中の方向指定変更による一瞬の停止と、重なる円範囲での折り返し・重複探索を軽減します。\nReduce movement interruptions on positional changes, reversals and repeated searches in overlapping circles."
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2.11-testing/BmrPrecision-0.4.2.11.zip",
+    "TestingChangelog": "0.4.2.11\n障害物を回り込む退避で早く離れすぎる問題を修正し、複数の予兆が重なる際の経路計算を軽量化しました。\nAvoid premature disengagement on detours and reduce route planning cost for overlapping waves."
   }
 ]
