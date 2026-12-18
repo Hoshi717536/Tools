@@ -56,7 +56,7 @@
     "Author": "Hoshi",
     "Name": "BMR Precision",
     "InternalName": "BmrPrecision",
-    "AssemblyVersion": "0.4.1.0",
+    "AssemblyVersion": "0.4.2.12",
     "Description": "Hoshi製の非公式拡張です。Combat Rebornの公式製品ではありません。\nBossMod Rebornの移動経路、退避のタイミング、敵との距離を調整します。Rotation Solver Rebornとの連携で移動技による接近にも対応します。設定は /bmrprecision。\nAn independent add-on by Hoshi, not affiliated with Combat Reborn. Adjust movement, dodge timing and target distance in BossMod Reborn. Optional Rotation Solver Reborn integration for gap closers. Settings: /bmrprecision.\nAGPL-3.0-or-later",
     "Punchline": "Hoshi製・非公式｜BMRの移動評価と退避タイミングを調整",
     "ApplicableVersion": "any",
@@ -72,15 +72,11 @@
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
-    "Changelog": "0.4.1.0\n重大な障害以外のログ出力を停止し、旧版の自動生成ログを整理します。手動の記録は保持します。\nOnly critical errors are logged. Legacy automatic traces are removed; manual recordings are retained.",
-    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.1/BmrPrecision-0.4.1.zip",
-    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.1/BmrPrecision-0.4.1.zip",
+    "Changelog": "0.4.2.12\n0.4.2.11の移動調整を安定版に反映。複数の予兆と障害物を考慮した退避・射程内への復帰を改善し、経路計算の負荷を軽減。ログは重大エラーのみです。\nStable release of 0.4.2.11 movement changes. Improved avoidance and return to range, reduced planning costs and critical-only logging.",
+    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2.12/BmrPrecision-0.4.2.12.zip",
+    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2.12/BmrPrecision-0.4.2.12.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1797504246",
-    "TestingAssemblyVersion": "0.4.2.11",
-    "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2.11-testing/BmrPrecision-0.4.2.11.zip",
-    "TestingChangelog": "0.4.2.11\n障害物を回り込む退避で早く離れすぎる問題を修正し、複数の予兆が重なる際の経路計算を軽量化しました。\nAvoid premature disengagement on detours and reduce route planning cost for overlapping waves."
+    "LastUpdate": "1797636014"
   }
 ]
