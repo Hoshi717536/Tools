@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1797504246",
-    "TestingAssemblyVersion": "0.4.2.8",
+    "TestingAssemblyVersion": "0.4.2.9",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2.8-testing/BmrPrecision-0.4.2.8.zip",
-    "TestingChangelog": "0.4.2.8\n同時に着弾する範囲を避ける際、安全余裕を維持しながら攻撃射程外で過ごす時間が短い経路を優先します。\nPrefer less time out of attack range when evading simultaneous impacts, preserving the safety margin."
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2.9-testing/BmrPrecision-0.4.2.9.zip",
+    "TestingChangelog": "0.4.2.9\n退避開始前に予兆が変化した場合、同じ安全余裕で希望距離や攻撃射程をより優先できる経路を再検討します。\nReconsider preferred combat positions when hazards change before departure, preserving the safety margin."
   }
 ]
