@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1797504246",
-    "TestingAssemblyVersion": "0.4.2.6",
+    "TestingAssemblyVersion": "0.4.2.7",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2.6-testing/BmrPrecision-0.4.2.6.zip",
-    "TestingChangelog": "0.4.2.6\n時間差攻撃の途中でも安全に射程内へ戻れる場合は復帰を開始します。徒歩で回避できるときの不要な移動技と折り返しを抑えました。\nReturn to range when the remaining waves permit it. Avoid unnecessary dashes and backtracking when walking is safe."
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2.7-testing/BmrPrecision-0.4.2.7.zip",
+    "TestingChangelog": "0.4.2.7\n連続攻撃の途中で進路が開いた時や敵が移動した時に、退避後の待機を見直して安全に射程内へ復帰します。\nRecheck waiting routes between attacks and when the target moves, preserving the safety margin on return."
   }
 ]
