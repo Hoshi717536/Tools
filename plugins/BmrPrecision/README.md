@@ -2,7 +2,7 @@
 
 <img src="icon.png" alt="BMR Precision" width="96" height="96">
 
-**0.4.2.12 安定版 / Stable · Hoshi · Dalamud API 15 · AGPL-3.0-or-later**
+**0.4.3.0 安定版 / Stable · Hoshi · Dalamud API 15 · AGPL-3.0-or-later**
 
 BossMod Reborn の自動移動を調整する、Hoshi 製の独立したプラグインです。Combat Reborn チームの公式製品ではありません。
 
@@ -26,6 +26,14 @@ BMR Precision is an independent add-on by Hoshi, not an official Combat Reborn r
 If upgrading from 0.4.0.92 or earlier, restart the game once.
 
 Add the URL above to Dalamud's custom plugin repositories, enable it and save. Install **BMR Precision** and use `/bmrprecision` to configure movement, target distance and dodge timing. Movement control requires Automovement in BossMod Reborn.
+
+## 0.4.3.0 安定版 / Stable
+
+0.4.2.12 を安定版系列に移行しました。移動判断に変更はなく、重大なエラーのみ記録します。
+
+Stable channel of 0.4.2.12. Movement is unchanged. Only critical errors are logged.
+
+[Release](https://github.com/Hoshi717536/Tools/releases/tag/BmrPrecision-v0.4.3) · [対応ソース / Corresponding source](https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.3/BmrPrecision-0.4.3-source.zip)
 
 ## 0.4.2.12 安定版 / Stable
 
