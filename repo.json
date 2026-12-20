@@ -31,8 +31,8 @@
     "Name": "Foot Camera",
     "InternalName": "FootCamera",
     "RepoUrl": "https://github.com/Hoshi717536/Tools",
-    "AssemblyVersion": "0.1.0.9",
-    "Changelog": "0.1.0.9\n0.1.0.2をベースに、地面を突き抜けるカメラ補正を制限し、足元付近での上下反転を防ぐ処理を追加しました。\n\nBased on 0.1.0.2. Limits camera displacement at terrain and guards against upside-down views near the feet.",
+    "AssemblyVersion": "0.1.1.0",
+    "Changelog": "0.1.1.0\n・コンテンツ中のみ有効にする設定を追加しました。\n・足元の回転中心にドットを表示し、色・不透明度・半径を変更できます。\nどちらも初期値はOFFです。設定は /footcamera。\n\nAdded optional duty-only activation and a pivot dot with customizable RGBA and radius. Both default to off. Open /footcamera to configure.",
     "Description": "自分の足元を中心に三人称カメラを回転させます。騎乗に対応。設定は /footcamera。\nOrbit the third-person camera around your feet or mount. Settings: /footcamera.\nAGPL-3.0-or-later",
     "ApplicableVersion": "any",
     "Tags": [
@@ -46,11 +46,11 @@
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/Hoshi717536/Tools/main/plugins/FootCamera/icon.png",
     "Punchline": "足元を中心にカメラを回転 / Orbit around your feet",
-    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/FootCamera-v0.1.0.9/FootCamera-0.1.0.9.zip",
-    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/FootCamera-v0.1.0.9/FootCamera-0.1.0.9.zip",
+    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/FootCamera-v0.1.1/FootCamera-0.1.1.zip",
+    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/FootCamera-v0.1.1/FootCamera-0.1.1.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1797344428"
+    "LastUpdate": "1797728766"
   },
   {
     "Author": "Hoshi",
