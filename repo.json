@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1797681836",
-    "TestingAssemblyVersion": "0.4.4.0",
+    "TestingAssemblyVersion": "0.4.4.1",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.4-testing/BmrPrecision-0.4.4.zip",
-    "TestingChangelog": "0.4.4.0\n0.4.2.11 を試験版系列に移行しました。移動判断に変更はなく、検証用の詳細記録を維持します。\nTesting channel of 0.4.2.11. Movement is unchanged. Detailed diagnostic logging is retained."
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.4.1-testing/BmrPrecision-0.4.4.1.zip",
+    "TestingChangelog": "0.4.4.1\n移動制限と重なる散開の出発時期、退避終端の再進入防止、初回経路処理の負荷を改善。\nEarlier spreads before movement locks, safer final steps and reduced cold-path overhead."
   }
 ]
