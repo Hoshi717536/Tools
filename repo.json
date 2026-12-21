@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1797681836",
-    "TestingAssemblyVersion": "0.4.4.1",
+    "TestingAssemblyVersion": "0.4.4.2",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.4.1-testing/BmrPrecision-0.4.4.1.zip",
-    "TestingChangelog": "0.4.4.1\n移動制限と重なる散開の出発時期、退避終端の再進入防止、初回経路処理の負荷を改善。\nEarlier spreads before movement locks, safer final steps and reduced cold-path overhead."
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.4.2-testing/BmrPrecision-0.4.4.2.zip",
+    "TestingChangelog": "0.4.4.2\n経路失効後の再接近、退避開始時の余裕と緊急経路の処理負荷を改善。\nRecover interrupted approaches, protect escape timing and reduce redundant emergency searches."
   }
 ]
