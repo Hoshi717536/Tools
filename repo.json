@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1798041332",
-    "TestingAssemblyVersion": "0.4.4.5",
+    "TestingAssemblyVersion": "0.4.4.6",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "0.4.4.5\n敵の詠唱終了に合わせて退避し、安全な詠唱の中断を軽減。静止中の詠唱中断時に取消要求を記録します。\nImprove escape timing and protect safe casts. Record cancellation requests on stationary interruptions.",
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.4.5-testing/BmrPrecision-0.4.4.5.zip"
+    "TestingChangelog": "0.4.4.6\n退避と詠唱開始の競合を抑え、安全な攻撃位置に到達後の移動を抑制します。\nCoordinate movement before cast start and stop redundant movement at safe casting positions.",
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.4.6-testing/BmrPrecision-0.4.4.6.zip"
   }
 ]
