@@ -56,7 +56,7 @@
     "Author": "Hoshi",
     "Name": "BMR Precision",
     "InternalName": "BmrPrecision",
-    "AssemblyVersion": "0.4.3.0",
+    "AssemblyVersion": "0.4.3.1",
     "Description": "Hoshi製の非公式拡張です。Combat Rebornの公式製品ではありません。\nBossMod Rebornの移動経路、退避のタイミング、敵との距離を調整します。Rotation Solver Rebornとの連携で移動技による接近にも対応します。設定は /bmrprecision。\nAn independent add-on by Hoshi, not affiliated with Combat Reborn. Adjust movement, dodge timing and target distance in BossMod Reborn. Optional Rotation Solver Reborn integration for gap closers. Settings: /bmrprecision.\nAGPL-3.0-or-later",
     "Punchline": "Hoshi製・非公式｜BMRの移動評価と退避タイミングを調整",
     "ApplicableVersion": "any",
@@ -72,15 +72,15 @@
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
-    "Changelog": "0.4.3.0\n0.4.2.12 を安定版系列に移行しました。移動判断に変更はなく、重大なエラーのみ記録します。\nStable channel of 0.4.2.12. Movement is unchanged. Only critical errors are logged.",
-    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.3/BmrPrecision-0.4.3.zip",
-    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.3/BmrPrecision-0.4.3.zip",
+    "Changelog": "0.4.3.1\n0.4.4.5 の退避経路と詠唱保護を安定版に反映しました。重大なエラーのみ記録します。\nIncludes the escape routing and cast protection from 0.4.4.5. Only critical errors are logged.",
+    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.3.1/BmrPrecision-0.4.3.1.zip",
+    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.3.1/BmrPrecision-0.4.3.1.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1797681836",
+    "LastUpdate": "1798041332",
     "TestingAssemblyVersion": "0.4.4.5",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.4.5-testing/BmrPrecision-0.4.4.5.zip",
-    "TestingChangelog": "0.4.4.5\n敵の詠唱終了に合わせて退避し、安全な詠唱の中断を軽減。静止中の詠唱中断時に取消要求を記録します。\nImprove escape timing and protect safe casts. Record cancellation requests on stationary interruptions."
+    "TestingChangelog": "0.4.4.5\n敵の詠唱終了に合わせて退避し、安全な詠唱の中断を軽減。静止中の詠唱中断時に取消要求を記録します。\nImprove escape timing and protect safe casts. Record cancellation requests on stationary interruptions.",
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.4.5-testing/BmrPrecision-0.4.4.5.zip"
   }
 ]
