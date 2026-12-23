@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1797681836",
-    "TestingAssemblyVersion": "0.4.4.4",
+    "TestingAssemblyVersion": "0.4.4.5",
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.4.4-testing/BmrPrecision-0.4.4.4.zip",
-    "TestingChangelog": "0.4.4.4\n遮蔽物出現時の回り込みと、安全に詠唱を継続できる場合の自動移動を修正しました。\nImprove obstacle escape and safe cast completion during automatic movement."
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.4.5-testing/BmrPrecision-0.4.4.5.zip",
+    "TestingChangelog": "0.4.4.5\n敵の詠唱終了に合わせて退避し、安全な詠唱の中断を軽減。静止中の詠唱中断時に取消要求を記録します。\nImprove escape timing and protect safe casts. Record cancellation requests on stationary interruptions."
   }
 ]
