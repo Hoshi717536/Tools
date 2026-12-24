@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1798041332",
-    "TestingAssemblyVersion": "0.4.4.7",
+    "TestingAssemblyVersion": "0.4.4.8",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "0.4.4.7\n詠唱中の微小移動と安全圏からの折り返しを抑え、即時詠唱効果の終了時に発行判定を更新します。\nProtect active casts, hold safe casting positions and recheck expiring instant casts.",
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.4.7-testing/BmrPrecision-0.4.4.7.zip"
+    "TestingChangelog": "0.4.4.8\n診断ログを独立化し、500MB×10世代で自動切替。予兆から移動入力までの記録を追加。\nRotate independent diagnostics and trace movement from warning to input.",
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.4.8-testing/BmrPrecision-0.4.4.8.zip"
   }
 ]
