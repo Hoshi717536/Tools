@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1798041332",
-    "TestingAssemblyVersion": "0.5.1.3",
+    "TestingAssemblyVersion": "0.5.1.4",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "0.5.1.3\nゲーム側の技・予兆データを優先し、範囲外被弾と未認識候補を記録。\nPrefer identifiable game telegraphs and record conflicting hits and unmatched attacks.",
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.1.3-testing/BmrPrecision-0.5.1.3.zip"
+    "TestingChangelog": "0.5.1.4\n実際の階層指定と先行予測を照合。被弾を補正の有無にかかわらず記録し、BMR認識済みの攻撃を未認識候補から分離。\nMatch game telegraphs to active layers and forecasts. Audit hits separately from geometry changes and distinguish known mechanics.",
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.1.4-testing/BmrPrecision-0.5.1.4.zip"
   }
 ]
