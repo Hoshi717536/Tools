@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1798041332",
-    "TestingAssemblyVersion": "0.4.4.8",
+    "TestingAssemblyVersion": "0.5.1.0",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "0.4.4.8\n診断ログを独立化し、500MB×10世代で自動切替。予兆から移動入力までの記録を追加。\nRotate independent diagnostics and trace movement from warning to input.",
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.4.8-testing/BmrPrecision-0.4.4.8.zip"
+    "TestingChangelog": "0.5.1.0\nコンテンツごとの補正タブ・ローカル自動収集・検証済み範囲の適用を追加。アイティオン星晶鏡の直線攻撃とミストウェイクの外周に対応。\nPer-duty corrections with local evidence, verified line and arena profiles, and individual controls.",
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.1-testing/BmrPrecision-0.5.1.zip"
   }
 ]
