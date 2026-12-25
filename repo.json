@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1798041332",
-    "TestingAssemblyVersion": "0.5.1.0",
+    "TestingAssemblyVersion": "0.5.1.1",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "0.5.1.0\nコンテンツごとの補正タブ・ローカル自動収集・検証済み範囲の適用を追加。アイティオン星晶鏡の直線攻撃とミストウェイクの外周に対応。\nPer-duty corrections with local evidence, verified line and arena profiles, and individual controls.",
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.1-testing/BmrPrecision-0.5.1.zip"
+    "TestingChangelog": "0.5.1.1\n円形の外周床を確認した場合、移動用の境界を安全円全体に置き換えます。他の予兆と障害物の判定は維持します。\nUse the full verified safe circle instead of intersecting it with the old navigation bounds.",
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.1.1-testing/BmrPrecision-0.5.1.1.zip"
   }
 ]
