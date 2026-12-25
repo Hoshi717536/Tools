@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1798041332",
-    "TestingAssemblyVersion": "0.5.1.4",
+    "TestingAssemblyVersion": "0.5.1.5",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "0.5.1.4\n実際の階層指定と先行予測を照合。被弾を補正の有無にかかわらず記録し、BMR認識済みの攻撃を未認識候補から分離。\nMatch game telegraphs to active layers and forecasts. Audit hits separately from geometry changes and distinguish known mechanics.",
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.1.4-testing/BmrPrecision-0.5.1.4.zip"
+    "TestingChangelog": "0.5.1.5\n同一の詠唱方向で観測した効果方向も直線範囲の安全判定に反映。独立した5回の正常観測後に時刻要確認を解除。\nInclude previously observed effect directions for matching line telegraphs. Clear timing warnings after five independent normal waves.",
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.1.5-testing/BmrPrecision-0.5.1.5.zip"
   }
 ]
