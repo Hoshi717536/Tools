@@ -56,7 +56,7 @@
     "Author": "Hoshi",
     "Name": "BMR Precision",
     "InternalName": "BmrPrecision",
-    "AssemblyVersion": "0.4.3.1",
+    "AssemblyVersion": "0.5.0.0",
     "Description": "Hoshi製の非公式拡張です。Combat Rebornの公式製品ではありません。\nBossMod Rebornの移動経路、退避のタイミング、敵との距離を調整します。Rotation Solver Rebornとの連携で移動技による接近にも対応します。設定は /bmrprecision。\nAn independent add-on by Hoshi, not affiliated with Combat Reborn. Adjust movement, dodge timing and target distance in BossMod Reborn. Optional Rotation Solver Reborn integration for gap closers. Settings: /bmrprecision.\nAGPL-3.0-or-later",
     "Punchline": "Hoshi製・非公式｜BMRの移動評価と退避タイミングを調整",
     "ApplicableVersion": "any",
@@ -72,15 +72,15 @@
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
-    "Changelog": "0.4.3.1\n0.4.4.5 の退避経路と詠唱保護を安定版に反映しました。重大なエラーのみ記録します。\nIncludes the escape routing and cast protection from 0.4.4.5. Only critical errors are logged.",
-    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.3.1/BmrPrecision-0.4.3.1.zip",
-    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.3.1/BmrPrecision-0.4.3.1.zip",
+    "Changelog": "0.5.0.0（公開版0.4.3.1からの変更）\n・「コンテンツごとの補正」を追加。技ごとにゲーム内の範囲情報を優先し、観測した方向差や安全な外周位置を反映します。補正の個別切替、被弾時の再照合、未認識候補の確認に対応しました。\n・通知時刻のずれを検出し、正常な5波で警告を解除。更新停止や通知滞留の影響を除外します。\n・安全圏到達後の不要な折り返しや詠唱中断、ライトスピードなどの効果終了直前の詠唱判断を改善しました。\nSince stable 0.4.3.1: per-duty corrections using game telegraphs, observed directions and arena boundaries, hit review and unknown candidates. Timing alerts recover after five clean waves and ignore stalled updates. Improved cast protection, instant-cast expiry handling and movement after reaching safety.",
+    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.0/BmrPrecision-0.5.0.zip",
+    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.0/BmrPrecision-0.5.0.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1798041332",
-    "TestingAssemblyVersion": "0.5.1.6",
+    "LastUpdate": "1798285856",
+    "TestingAssemblyVersion": "0.5.1.7",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "0.5.1.6\n範囲形状を変換できない技でも、時刻要確認の解除後に早い着弾を再検出します。移動判断と安全余裕は変更ありません。\nDetect early effects again after timing warnings clear, even for unsupported shapes. Movement decisions and safety margins are unchanged.",
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.1.6-testing/BmrPrecision-0.5.1.6.zip"
+    "TestingChangelog": "0.5.1.7\n更新停止や通知の滞留で信頼できない時刻を、早着の検出と警告解除の集計から除外します。\nExclude stalled updates and compressed notification bursts from early warnings and recovery counts.",
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.1.7-testing/BmrPrecision-0.5.1.7.zip"
   }
 ]
