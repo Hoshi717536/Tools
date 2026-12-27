@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1798387386",
-    "TestingAssemblyVersion": "0.5.1.9",
+    "TestingAssemblyVersion": "0.5.1.10",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "0.5.1.9\nフェーズ移行後、着地点が経路データの範囲外でも、ゲーム側で通行でき、予兆を避けられる経路を確認して戦闘エリアへ復帰するようにしました。足場の切り替わり時の移動判断、直線頭割りの合流、複数予兆の経路評価を改善しました。\nRecover from landings outside navigation coverage after checking game passability and hazards. Improved platform transitions, line stack positioning and route evaluation for overlapping hazards.",
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.1.9-testing/BmrPrecision-0.5.1.9.zip"
+    "TestingChangelog": "0.5.1.10\nフェーズ移行などで経路データの範囲外に着地した後、復帰の出だしで小刻みに動く問題を修正しました。現在地からの通行可否と予兆の安全確認は維持しています。\nPrevent stuttering when returning from an off-mesh landing. Keep checking the path from the current position and validating hazards.",
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.1.10-testing/BmrPrecision-0.5.1.10.zip"
   }
 ]
