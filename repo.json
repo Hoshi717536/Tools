@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1798387386",
-    "TestingAssemblyVersion": "0.5.1.10",
+    "TestingAssemblyVersion": "0.5.1.11",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "0.5.1.10\nフェーズ移行などで経路データの範囲外に着地した後、復帰の出だしで小刻みに動く問題を修正しました。現在地からの通行可否と予兆の安全確認は維持しています。\nPrevent stuttering when returning from an off-mesh landing. Keep checking the path from the current position and validating hazards.",
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.1.10-testing/BmrPrecision-0.5.1.10.zip"
+    "TestingChangelog": "0.5.1.11\n自分が直線頭割りの対象のとき、退避用の移動技で味方から直線を逸らす問題を修正しました。\nKeep the party in self-targeted line stacks when evaluating movement skills and emergency escapes.",
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.1.11-testing/BmrPrecision-0.5.1.11.zip"
   }
 ]
