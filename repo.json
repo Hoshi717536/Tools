@@ -78,9 +78,9 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1798387386",
-    "TestingAssemblyVersion": "0.5.1.8",
+    "TestingAssemblyVersion": "0.5.1.9",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "0.5.1.8\nDalamudの更新後に通行判定に接続できず、自動接近・徒歩経路の確認が使えなくなる問題を修正しました。接続・解除に必要な処理の互換性を確認し、無関係な変更では停止しません。\nFix passability startup after Dalamud updates. Check the required hook lifecycle independently of unrelated changes.",
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.1.8-testing/BmrPrecision-0.5.1.8.zip"
+    "TestingChangelog": "0.5.1.9\nフェーズ移行後、着地点が経路データの範囲外でも、ゲーム側で通行でき、予兆を避けられる経路を確認して戦闘エリアへ復帰するようにしました。足場の切り替わり時の移動判断、直線頭割りの合流、複数予兆の経路評価を改善しました。\nRecover from landings outside navigation coverage after checking game passability and hazards. Improved platform transitions, line stack positioning and route evaluation for overlapping hazards.",
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.1.9-testing/BmrPrecision-0.5.1.9.zip"
   }
 ]
