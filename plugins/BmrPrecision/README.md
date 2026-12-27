@@ -2,11 +2,34 @@
 
 <img src="icon.png" alt="BMR Precision" width="96" height="96">
 
-**0.4.3.1 安定版 / Stable · Hoshi · Dalamud API 15 · AGPL-3.0-or-later**
+**0.5.0.1 公開版 / Stable · Hoshi · Dalamud API 15 · AGPL-3.0-or-later**
+
+## 0.5.0.1 通行判定の互換性 / Passability compatibility
+
+Dalamud 更新後の自動接近・徒歩経路の接続不良を修正。接続・解除に使う処理を確認し、互換性が確認できない場合は安全のため接続を停止します。
+Check the required hook lifecycle independently of unrelated changes to Dalamud. Incompatible backends remain disabled.
 
 BossMod Reborn の自動移動を調整する、Hoshi 製の独立したプラグインです。Combat Reborn チームの公式製品ではありません。
 
 設定したリポジトリのURLはそのままで更新できます。
+
+## 0.5.0.0 コンテンツごとの補正 / Per-duty corrections
+
+公開版は 0.5.0 系、開発・テスト版は 0.5.1 系です。更新の長い空白や通知の滞留が認められた場合、その時刻は警告の判定にも解除の集計にも使用しません。
+
+「コンテンツごとの補正」で検索・個別の有効化・観測のリセットができます。自動収集・ゲーム内範囲優先は初期値 ON。ベクター評価と Automovement が有効なとき、対応する予兆と技データ・効果通知を照合します。集計は設定フォルダーの duty-corrections.json に保存し、外部には送信しません。OFF やリセットは安全な戦闘外で行ってください。
+
+- 時刻要確認は独立した5回の予測誤差が連続して±50ms以内になった場合に自動解除。多段の同時通知はまとめ、範囲矛盾の記録は解除しません。
+- 固定直線は技の幅を変えず、同じ技・範囲定義・詠唱方向で記録した効果方向も回避対象に含めます。
+- アグライアショットは既知の定義と一致した場合だけ、往路は幅4m・長さ20m、復路は幅4m・長さ40m。危険域の補正は移動判断用で、BMR本体の描画は変更しません。
+- 外周床は円形の縮小と予兆の一致を確認して移動用の境界を安全円全体に置き換えます。別の予兆・障害物・物理的な通行制限は維持し、独自の障害物マップや投影層を移動させません。
+- BMRの先行予測の時刻を維持し、技IDを特定できればゲームデータを使います。実詠唱通知後は対応する起点・方向・技定義を優先。本人の被弾や静止した非被弾を適用条件としません。
+- 固定の円、直線、扇形、十字、ドーナツ、突進のうち寸法と対応が特定できる場合が対象。特殊処理や情報不足時は警告を維持します。ゲーム内定義は実際の被弾範囲を保証しません。
+- 階層の指定がない通常の範囲を照合し、固定円の先行予測を対応する実詠唱で更新します。距離減衰、頭割り、遮蔽等は専用処理を維持し、被弾を認識済みとして記録します。
+- 範囲外被弾時は両範囲の和集合を使い、時刻の矛盾とは別に記録します。対応する予兆を特定できない被弾は未認識候補として記録し、回避対象に自動追加しません。
+- 公開版は重大なエラーのみを記録し、試験用の独立診断ログは出力しません。0.4秒の標準判定マージンは変えていません。
+
+The stable build stores local correction data without detailed diagnostic logs. Search by duty or action, inspect evidence and disable individual rules. Unmatched attacks are candidates only. Navigation changes do not change BMR overlays.
 
 ## 導入と設定
 
@@ -27,23 +50,31 @@ If upgrading from 0.4.0.92 or earlier, restart the game once.
 
 Add the URL above to Dalamud's custom plugin repositories, enable it and save. Install **BMR Precision** and use `/bmrprecision` to configure movement, target distance and dodge timing. Movement control requires Automovement in BossMod Reborn.
 
-## 0.4.3.1 安定版 / Stable
+## 0.4.4.7 テスト版 / Testing
 
-0.4.4.5 の退避経路と詠唱保護を安定版に反映しました。重大なエラーのみ記録します。
+詠唱中の微小移動と安全圏からの折り返しを抑え、即時詠唱効果の終了時に発行判定を更新します。
 
-Includes the escape routing and cast protection from 0.4.4.5. Only critical errors are logged.
+[Release](https://github.com/Hoshi717536/Tools/releases/tag/BmrPrecision-v0.4.4.7-testing) · [対応ソース / Corresponding source](https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.4.7-testing/BmrPrecision-0.4.4.7-source.zip)
 
-[Release](https://github.com/Hoshi717536/Tools/releases/tag/BmrPrecision-v0.4.3.1) · [対応ソース / Corresponding source](https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.3.1/BmrPrecision-0.4.3.1-source.zip)
+## 0.4.4.2 テスト版 / Testing
 
-## 0.4.2.12 安定版 / Stable
+直進できない場合の再接近、退避時の移動指示の引き継ぎと緊急探索の負荷を改善しました。
 
-0.4.2.11 の移動判断を安定版に反映しました。複数の予兆と障害物を考慮した退避、射程内への復帰、経路計算の負荷を改善しました。安定版では重大なエラーだけを記録します。
+Recover blocked approaches, preserve escape deadlines on handoff and avoid redundant emergency searches.
 
-This stable release adopts the movement decisions of 0.4.2.11, improving avoidance, return to attack range and planning cost. Only critical errors are logged.
+## 0.4.4.1 テスト版 / Testing
 
-[Release](https://github.com/Hoshi717536/Tools/releases/tag/BmrPrecision-v0.4.2.12) · [対応ソース / Corresponding source](https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.2.12/BmrPrecision-0.4.2.12-source.zip)
+移動制限と重なる散開の待機、退避終端の再進入、初回の経路処理負荷を改善しました。
 
-## 0.4.2.11 テスト版 / Testing
+## 0.4.4.0 テスト版 / Testing
+
+0.4.4.1 を試験版系列に移行しました。移動判断に変更はなく、検証用の詳細記録を維持します。
+
+Testing channel of 0.4.4.1. Movement is unchanged. Detailed diagnostic logging is retained.
+
+[Release](https://github.com/Hoshi717536/Tools/releases/tag/BmrPrecision-v0.4.4-testing) · [対応ソース / Corresponding source](https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.4.4-testing/BmrPrecision-0.4.4-source.zip)
+
+## 0.4.4.1 テスト版 / Testing
 
 障害物を回り込む退避で早く離れすぎる問題を修正し、複数の予兆が重なる際の経路計算を軽量化しました。
 
