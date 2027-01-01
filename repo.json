@@ -56,7 +56,7 @@
     "Author": "Hoshi",
     "Name": "BMR Precision",
     "InternalName": "BmrPrecision",
-    "AssemblyVersion": "0.5.0.1",
+    "AssemblyVersion": "0.5.0.2",
     "Description": "Hoshi製の非公式拡張です。Combat Rebornの公式製品ではありません。\nBossMod Rebornの移動経路、退避のタイミング、敵との距離を調整します。Rotation Solver Rebornとの連携で移動技による接近にも対応します。設定は /bmrprecision。\nAn independent add-on by Hoshi, not affiliated with Combat Reborn. Adjust movement, dodge timing and target distance in BossMod Reborn. Optional Rotation Solver Reborn integration for gap closers. Settings: /bmrprecision.\nAGPL-3.0-or-later",
     "Punchline": "Hoshi製・非公式｜BMRの移動評価と退避タイミングを調整",
     "ApplicableVersion": "any",
@@ -72,15 +72,15 @@
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
-    "Changelog": "0.5.0.1\nDalamudの更新後に通行判定に接続できず、自動接近・徒歩経路の確認が使えなくなる問題を修正しました。接続・解除に必要な処理の互換性を確認し、無関係な変更では停止しません。\nFix passability startup after Dalamud updates. Check the required hook lifecycle independently of unrelated changes.",
-    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.0.1/BmrPrecision-0.5.0.1.zip",
-    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.0.1/BmrPrecision-0.5.0.1.zip",
+    "Changelog": "0.5.0.2\nBossMod Reborn 7.5.8.40でベクター経路に接続できず、方向指定の距離補正も機能しなくなる問題を修正しました。旧形式との互換性を維持しています。\nRestore vector navigation and positional distance adjustment with BossMod Reborn 7.5.8.40 while retaining support for the previous AI interface.",
+    "DownloadLinkInstall": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.0.2/BmrPrecision-0.5.0.2.zip",
+    "DownloadLinkUpdate": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.0.2/BmrPrecision-0.5.0.2.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1798387386",
-    "TestingAssemblyVersion": "0.5.1.11",
+    "LastUpdate": "1798795002",
+    "TestingAssemblyVersion": "0.5.1.12",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "0.5.1.11\n自分が直線頭割りの対象のとき、退避用の移動技で味方から直線を逸らす問題を修正しました。\nKeep the party in self-targeted line stacks when evaluating movement skills and emergency escapes.",
-    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.1.11-testing/BmrPrecision-0.5.1.11.zip"
+    "TestingChangelog": "0.5.1.12\nBossMod Reborn 7.5.8.40でベクター経路に接続できず、方向指定の距離補正も機能しなくなる問題を修正しました。旧形式との互換性を維持しています。\nRestore vector navigation and positional distance adjustment with BossMod Reborn 7.5.8.40 while retaining support for the previous AI interface.",
+    "DownloadLinkTesting": "https://github.com/Hoshi717536/Tools/releases/download/BmrPrecision-v0.5.1.12-testing/BmrPrecision-0.5.1.12.zip"
   }
 ]
