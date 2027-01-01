@@ -2,7 +2,13 @@
 
 <img src="icon.png" alt="BMR Precision" width="96" height="96">
 
-**0.5.0.1 公開版 / Stable · Hoshi · Dalamud API 15 · AGPL-3.0-or-later**
+**0.5.0.2 公開版 / Stable · Hoshi · Dalamud API 15 · AGPL-3.0-or-later**
+
+## 0.5.0.2 BMR互換性 / BMR compatibility
+
+BossMod Reborn 7.5.8.40でベクター経路に接続できず、方向指定の距離補正も機能しなくなる問題を修正しました。旧形式との互換性を維持しています。
+
+Restore vector navigation and positional distance adjustment with BossMod Reborn 7.5.8.40 while retaining support for the previous AI interface.
 
 ## 0.5.0.1 通行判定の互換性 / Passability compatibility
 
